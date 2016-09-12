@@ -86,7 +86,7 @@ def integrate(self, t, events=None):
         integration, but the solution will be computed for all other values
         in `t` as well. Values of `t` must be sorted and located relative to
         the current time according to the integration direction.
-    event : list of callable or None, optional
+    events : list of callable or None, optional
         Events. Specification is the same as was in `solve_ivp`.
     
     Returns
