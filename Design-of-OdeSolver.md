@@ -26,8 +26,6 @@ def __init__(fun, y0, y0, t_crit, store='none', **options):
              solution including state vectors.
 
         Default is 'none'.
-    save_history : bool
-        Whether to store history of computed values of state.
     **options
         Other options specific to a solver.
     """
