@@ -52,12 +52,12 @@ def step(self, max_step=np.inf, events=None):
 
     Returns
     -------
-    t_prev : float
-        Previous time.
     t : float
         New time.
     y : ndarray
         New state.
+   t_prev : float
+        Previous time.
     spline : callable
         Continuous solution defined over [t_prev, t].
     t_events : ndarray
@@ -66,7 +66,7 @@ def step(self, max_step=np.inf, events=None):
         during [t_prev, t].
     """
 ```
-`t_prev` is returned to make it convenient to evaluate `spline`, otherwise it's awkward to get the interval where `spline` is defined. Alternative approach is to define `spline` over [0, 1], but I think it is inconsistent and probably worse.
+`t_prev` is returned to make it convenient to evaluate `spline` also I suspect that in multi-step methods `t_prev` might be not the last time reached by the solver. Perhaps it can be a better way.
 
 
 Integration over interval
