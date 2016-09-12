@@ -56,7 +56,7 @@ def step(self, max_step=np.inf, events=None):
         New time.
     y : ndarray
         New state.
-   t_prev : float
+    t_prev : float
         Previous time.
     spline : callable
         Continuous solution defined over [t_prev, t].
